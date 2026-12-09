@@ -1,20 +1,20 @@
 {
-  "name": "pgvector",
-  "package": "pgvector",
-  "version": "1.0.0",
-  "title": "مكتبة pgvector — مكتبة pgvector للغة APL للغة APL",
-  "description": "مكتبة pgvector للغة APL. كلمات عربية للغة APL تلف حزمة pgvector.",
-  "entry": "pgvector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pgvector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pgvector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pgvector"
+ "name": "pgvector",
+ "package": "pgvector",
+ "version": "1.0.0",
+ "title": "مكتبة pgvector للغة APL",
+ "description": "مكتبة pgvector للغة APL. كلمات عربية للغة APL تلف حزمة pgvector.",
+ "entry": "pgvector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pgvector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pgvector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pgvector"
 }
