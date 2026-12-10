@@ -3,7 +3,7 @@
  "package": "pgvector",
  "version": "1.0.0",
  "title": "مكتبة pgvector للغة APL",
- "description": "مكتبة pgvector للغة APL. كلمات عربية للغة APL تلف حزمة pgvector.",
+ "description": "تخزين المتجهات في PostgreSQL بأسماء عربية: الأنواع والتسجيل مع السائقين.",
  "entry": "pgvector_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
